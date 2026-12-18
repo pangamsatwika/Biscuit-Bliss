@@ -1,0 +1,690 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biscuit Bliss | Premium Biscuits</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-preloader" id="sitePreloader" aria-hidden="true">
+    <div class="preloader-crosshair"></div>
+    <div class="preloader-particles" id="preloaderParticles"></div>
+    <div class="preloader-inner">
+        <div class="preloader-ring-wrap">
+            <svg class="preloader-ring-svg" viewBox="0 0 100 100">
+                <circle class="preloader-ring-track" cx="50" cy="50" r="44"></circle>
+                <circle class="preloader-ring-arc" id="preloaderArc" cx="50" cy="50" r="44"></circle>
+            </svg>
+            <div class="preloader-icon">
+                <i class="fa-solid fa-cookie-bite"></i>
+            </div>
+        </div>
+        <h2 class="preloader-brand">Biscuit Bliss</h2>
+        <p class="preloader-tagline">Crafting Delicious Moments</p>
+        <div class="preloader-bar">
+            <div class="preloader-bar-fill" id="preloaderBarFill"></div>
+        </div>
+        <span class="preloader-percent" id="preloaderPercent">0 %</span>
+    </div>
+</div>
+<nav class="navbar biscuit-navbar">
+    <div class="container">
+        <a href="#home" class="navbar-brand">
+            Biscuit <span>Bliss.</span>
+        </a>
+
+        <div class="nav-mobile-controls">
+            <a href="#products" class="nav-order nav-order-mobile">
+                Order Now <span class="order-arrow">&#8599;</span>
+            </a>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+            <div class="nav-center">
+                <a href="#home">Home</a>
+                <a href="#products">Menu</a>
+                <a href="#about">About</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="nav-login" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a>
+                <a href="#products" class="nav-order">
+                    Order Now <span class="order-arrow">&#8599;</span>
+                </a>
+                <button class="cart-nav" id="openCart" aria-label="Open shopping bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="biscuit-hero" id="home">
+
+
+    <div class="hero-slide active" data-theme="unibic">
+        <div class="hero-top">
+            <span class="hero-eyebrow">BISCUIT BLISS · FRESHLY BAKED</span>
+            <h1 class="hero-title">Unibic Choco Chip</h1>
+            <p class="hero-desc">Rich dark chocolate chunks, roasted cashews and creamy golden butter.</p>
+            <p class="hero-subdesc">Experience crunch and happiness in every delicious bite.</p>
+            <a href="#products" class="hero-cta">
+                Explore Our Biscuits <span class="order-arrow">&#8599;</span>
+            </a>
+        </div>
+
+        <div class="hero-decoration left-decoration" aria-hidden="true">
+            <img src="images/ing-unibic.png" alt="Dark chocolate chunks, cashews, butter and wheat">
+        </div>
+
+        <div class="hero-decoration right-decoration" aria-hidden="true">
+            <img src="images/ing-unibic.png" alt="Dark chocolate chunks, cashews, butter and wheat">
+        </div>
+
+        <div class="hero-circle">
+            <div class="circle-outline outline-one"></div>
+            <div class="circle-outline outline-two"></div>
+            <svg class="circle-text-svg" viewBox="0 0 500 500" aria-hidden="true">
+                <defs>
+                    <path id="circlePath1" d="M 250,250 m -224,0 a 224,224 0 1,1 448,0 a 224,224 0 1,1 -448,0" />
+                </defs>
+                <text>
+                    <textPath href="#circlePath1" startOffset="0%">
+                        DARK CHOCOLATE &bull; ROASTED CASHEWS &bull; GOLDEN BUTTER &bull; WHEAT &bull; DARK CHOCOLATE &bull; ROASTED CASHEWS &bull;
+                    </textPath>
+                </text>
+            </svg>
+            <div class="circle-outline outline-three"></div>
+
+            <div class="circle-biscuit">
+                <img src="images/unibic-plate.jpg" alt="Unibic Choco Chip Cookies">
+            </div>
+        </div>
+
+        <div class="hero-bottom-left">01 &mdash; 04 / BISCUIT COLLECTION</div>
+        <div class="hero-bottom-right">TASTE THE DIFFERENCE</div>
+    </div>
+
+  
+    <div class="hero-slide" data-theme="jimjam">
+        <div class="hero-top">
+            <span class="hero-eyebrow">BISCUIT BLISS · CREAM &amp; JAM EDITION</span>
+            <h1 class="hero-title">Jim Jam Cream</h1>
+            <p class="hero-desc">Crisp golden fluted biscuits layered with tangy strawberry jam and vanilla cream.</p>
+            <p class="hero-subdesc">Experience happiness in every delicious bite.</p>
+            <a href="#products" class="hero-cta">
+                Explore Our Biscuits <span class="order-arrow">&#8599;</span>
+            </a>
+        </div>
+
+        <div class="hero-decoration left-decoration" aria-hidden="true">
+            <img src="images/ing-jimjam.png" alt="Fresh strawberries, strawberry jam and vanilla cream">
+        </div>
+
+        <div class="hero-decoration right-decoration" aria-hidden="true">
+            <img src="images/ing-jimjam.png" alt="Fresh strawberries, strawberry jam and vanilla cream">
+        </div>
+
+        <div class="hero-circle">
+            <div class="circle-outline outline-one"></div>
+            <div class="circle-outline outline-two"></div>
+            <svg class="circle-text-svg" viewBox="0 0 500 500" aria-hidden="true">
+                <defs>
+                    <path id="circlePath2" d="M 250,250 m -224,0 a 224,224 0 1,1 448,0 a 224,224 0 1,1 -448,0" />
+                </defs>
+                <text>
+                    <textPath href="#circlePath2" startOffset="0%">
+                        STRAWBERRY JAM &bull; VANILLA CREAM &bull; GOLDEN BISCUIT &bull; SUGAR CRYSTALS &bull; STRAWBERRY JAM &bull; VANILLA CREAM &bull;
+                    </textPath>
+                </text>
+            </svg>
+            <div class="circle-outline outline-three"></div>
+
+            <div class="circle-biscuit">
+                <img src="images/jimjam-plate.jpg" alt="Jim Jam Cream Biscuits">
+            </div>
+        </div>
+
+        <div class="hero-bottom-left">02 &mdash; 04 / BISCUIT COLLECTION</div>
+        <div class="hero-bottom-right">PURE CREAMY BLISS</div>
+    </div>
+
+
+    <div class="hero-slide" data-theme="happyhappy">
+        <div class="hero-top">
+            <span class="hero-eyebrow">BISCUIT BLISS · CHOCO-CHIP CLASSIC</span>
+            <h1 class="hero-title">Happy Happy Choco</h1>
+            <p class="hero-desc">Rich roasted cocoa dough studded with crunchy dark chocolate chips.</p>
+            <p class="hero-subdesc">Experience happiness in every delicious bite.</p>
+            <a href="#products" class="hero-cta">
+                Explore Our Biscuits <span class="order-arrow">&#8599;</span>
+            </a>
+        </div>
+
+        <div class="hero-decoration left-decoration" aria-hidden="true">
+            <img src="images/ing-happyhappy.png" alt="Roasted cocoa beans and dark chocolate chunks">
+        </div>
+
+        <div class="hero-decoration right-decoration" aria-hidden="true">
+            <img src="images/ing-happyhappy.png" alt="Roasted cocoa beans and dark chocolate chunks">
+        </div>
+
+        <div class="hero-circle">
+            <div class="circle-outline outline-one"></div>
+            <div class="circle-outline outline-two"></div>
+            <svg class="circle-text-svg" viewBox="0 0 500 500" aria-hidden="true">
+                <defs>
+                    <path id="circlePath3" d="M 250,250 m -224,0 a 224,224 0 1,1 448,0 a 224,224 0 1,1 -448,0" />
+                </defs>
+                <text>
+                    <textPath href="#circlePath3" startOffset="0%">
+                        ROASTED COCOA &bull; CHOCO CHIPS &bull; DARK CHOCOLATE &bull; CRISP BAKE &bull; ROASTED COCOA &bull; CHOCO CHIPS &bull;
+                    </textPath>
+                </text>
+            </svg>
+            <div class="circle-outline outline-three"></div>
+
+            <div class="circle-biscuit">
+                <img src="images/happyhappy-plate.jpg" alt="Happy Happy Choco Chip Cookies">
+            </div>
+        </div>
+
+        <div class="hero-bottom-left">03 &mdash; 04 / BISCUIT COLLECTION</div>
+        <div class="hero-bottom-right">CHOCOLATE HEAVEN</div>
+    </div>
+
+    <div class="hero-slide" data-theme="oreo">
+        <div class="hero-top">
+            <span class="hero-eyebrow">BISCUIT BLISS · TWIST, LICK &amp; DUNK</span>
+            <h1 class="hero-title">Oreo Classic Creme</h1>
+            <p class="hero-desc">Bold dark cocoa wafers sandwiching a generous swirl of smooth vanilla creme.</p>
+            <p class="hero-subdesc">Experience happiness in every delicious bite.</p>
+            <a href="#products" class="hero-cta">
+                Explore Our Biscuits <span class="order-arrow">&#8599;</span>
+            </a>
+        </div>
+
+        <div class="hero-decoration left-decoration" aria-hidden="true">
+            <img src="images/ing-oreo.png" alt="Dark cocoa beans, chocolate and vanilla creme">
+        </div>
+
+        <div class="hero-decoration right-decoration" aria-hidden="true">
+            <img src="images/ing-oreo.png" alt="Dark cocoa beans, chocolate and vanilla creme">
+        </div>
+
+        <div class="hero-circle">
+            <div class="circle-outline outline-one"></div>
+            <div class="circle-outline outline-two"></div>
+            <svg class="circle-text-svg" viewBox="0 0 500 500" aria-hidden="true">
+                <defs>
+                    <path id="circlePath4" d="M 250,250 m -224,0 a 224,224 0 1,1 448,0 a 224,224 0 1,1 -448,0" />
+                </defs>
+                <text>
+                    <textPath href="#circlePath4" startOffset="0%">
+                        DARK COCOA &bull; VANILLA CREME &bull; CRISP WAFER &bull; SWEET MILK &bull; DARK COCOA &bull; VANILLA CREME &bull;
+                    </textPath>
+                </text>
+            </svg>
+            <div class="circle-outline outline-three"></div>
+
+            <div class="circle-biscuit">
+                <img src="images/oreo-plate.jpg" alt="Oreo Classic Creme Biscuits">
+            </div>
+        </div>
+
+        <div class="hero-bottom-left">04 &mdash; 04 / BISCUIT COLLECTION</div>
+        <div class="hero-bottom-right">TWIST · LICK · DUNK</div>
+    </div>
+
+
+    <button class="hero-arrow prev-slide" id="prevSlide" aria-label="Previous biscuit">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <button class="hero-arrow next-slide" id="nextSlide" aria-label="Next biscuit">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="hero-dots" id="heroDots"></div>
+
+</section>
+
+
+
+
+
+<section class="about-section section-padding" id="about">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="about-image">
+                    <div class="about-media-frame">
+                        <video class="about-video" autoplay loop muted playsinline poster="images/about-biscuit.gif">
+                            <source src="images/about-biscuit.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="about-badge">
+                        <strong>100%</strong>
+                        <span>Happiness</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <span class="section-subtitle">OUR STORY</span>
+                <h2 class="section-title">A Little Biscuit, A Lot of Happiness</h2>
+                <p class="section-description">
+                    At Biscuit Bliss, we believe every moment deserves a little sweetness.
+                    We bring you delicious biscuits made with carefully selected ingredients
+                    and a whole lot of love.
+                </p>
+                <p class="section-description">
+                    From classic butter biscuits to rich chocolate cookies, every bite
+                    is made to bring a smile to your face.
+                </p>
+                <a href="#products" class="about-btn">Discover Our Biscuits</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="products-section section-padding" id="products">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="section-subtitle">OUR COLLECTION</span>
+            <h2 class="section-title">Explore Our Delicious Biscuits</h2>
+            <p>Find your favourite flavour and make every moment sweeter.</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="cookies">Cookies</button>
+            <button class="filter-btn" data-filter="butter">Butter</button>
+            <button class="filter-btn" data-filter="chocolate">Chocolate</button>
+            <button class="filter-btn" data-filter="cream">Cream</button>
+        </div>
+
+        <div class="row g-4" id="productList">
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="cookies chocolate">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Bestseller</span>
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="images/unibic-plate.jpg" alt="Unibic Choco Chip Cookies">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cookies</span>
+                        <h5>Unibic Choco Chip</h5>
+                        <div class="product-bottom">
+                            <strong>₹199</strong>
+                            <button class="add-cart" data-name="Unibic Choco Chip" data-price="199" data-image="images/unibic-plate.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="cream">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Fan Favourite</span>
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="images/jimjam-plate.jpg" alt="Jim Jam Cream Biscuits">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cream &amp; Jam</span>
+                        <h5>Jim Jam Cream</h5>
+                        <div class="product-bottom">
+                            <strong>₹149</strong>
+                            <button class="add-cart" data-name="Jim Jam Cream" data-price="149" data-image="images/jimjam-plate.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="chocolate cookies">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Popular</span>
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="images/happyhappy-plate.jpg" alt="Happy Happy Choco Biscuits">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Chocolate</span>
+                        <h5>Happy Happy Choco</h5>
+                        <div class="product-bottom">
+                            <strong>₹129</strong>
+                            <button class="add-cart" data-name="Happy Happy Choco" data-price="129" data-image="images/happyhappy-plate.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="cream chocolate">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Classic</span>
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="images/oreo-plate.jpg" alt="Oreo Classic Creme">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cream</span>
+                        <h5>Oreo Classic Creme</h5>
+                        <div class="product-bottom">
+                            <strong>₹179</strong>
+                            <button class="add-cart" data-name="Oreo Classic Creme" data-price="179" data-image="images/oreo-plate.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="cookies">
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Classic cookies">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cookies</span>
+                        <h5>Classic Crunch Cookies</h5>
+                        <div class="product-bottom">
+                            <strong>₹159</strong>
+                            <button class="add-cart" data-name="Classic Crunch Cookies" data-price="159" data-image="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="butter">
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600" alt="Classic butter cookies">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Butter</span>
+                        <h5>Classic Butter Cookies</h5>
+                        <div class="product-bottom">
+                            <strong>₹189</strong>
+                            <button class="add-cart" data-name="Classic Butter Cookies" data-price="189" data-image="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="chocolate">
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" alt="Chocolate treats">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Chocolate</span>
+                        <h5>Choco Delight Biscuits</h5>
+                        <div class="product-bottom">
+                            <strong>₹209</strong>
+                            <button class="add-cart" data-name="Choco Delight Biscuits" data-price="209" data-image="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 product-item" data-category="cream">
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="like-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Cream cookies">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cream</span>
+                        <h5>Sweet Cream Cookies</h5>
+                        <div class="product-bottom">
+                            <strong>₹169</strong>
+                            <button class="add-cart" data-name="Sweet Cream Cookies" data-price="169" data-image="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="offer-section">
+    <div class="container">
+        <div class="offer-content">
+            <span>LIMITED TIME OFFER</span>
+            <h2>Make Your Day Sweeter!</h2>
+            <p>Enjoy 20% OFF on your first biscuit order.</p>
+            <a href="#products" class="offer-btn">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<section class="reviews-section section-padding" id="reviews">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="section-subtitle">HAPPY CUSTOMERS</span>
+            <h2 class="section-title">Sweet Words From Our Customers</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The chocolate cookies are absolutely delicious. Fresh, crunchy and full of flavour!"</p>
+                    <h5>Priya S.</h5>
+                    <span>Happy Customer</span>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I loved the butter biscuits. They taste homemade and the packaging is beautiful."</p>
+                    <h5>Rahul K.</h5>
+                    <span>Happy Customer</span>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Great taste and quick delivery. Definitely ordering again for my family."</p>
+                    <h5>Ananya R.</h5>
+                    <span>Happy Customer</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="newsletter-section">
+    <div class="container text-center">
+        <span class="section-subtitle">STAY IN THE LOOP</span>
+        <h2>Get Sweet Updates!</h2>
+        <p>Subscribe to receive special offers and delicious updates.</p>
+        <form id="newsletterForm" class="newsletter-form">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+</section>
+
+<section class="contact-section section-padding" id="contact">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <span class="section-subtitle">GET IN TOUCH</span>
+                <h2 class="section-title">We'd Love to Hear From You</h2>
+                <p>Have a question or want to know more about our biscuits? Send us a message.</p>
+                <div class="contact-detail"><i class="fa-solid fa-envelope"></i> hello@biscuitbliss.com</div>
+                <div class="contact-detail"><i class="fa-solid fa-phone"></i> +917995261219</div>
+                <div class="contact-detail"><i class="fa-solid fa-location-dot"></i> India</div>
+            </div>
+
+            <div class="col-lg-7">
+                <form id="contactForm" class="contact-form">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="col-12">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="send-btn">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <a href="#home" class="footer-brand"><i class="fa-solid fa-cookie-bite"></i> BISCUIT BLISS.</a>
+                <p>Making your everyday moments sweeter, one biscuit at a time.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-6">
+                <h5>Quick Links</h5>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="col-lg-3 col-6">
+                <h5>Customer Care</h5>
+                <a href="#contact">Contact Us</a>
+                <a href="#contact">Delivery Information</a>
+                <a href="#contact">FAQs</a>
+            </div>
+            <div class="col-lg-3">
+                <h5>Opening Hours</h5>
+                <p>Monday - Saturday</p>
+                <p>9:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Biscuit Bliss. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+<div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel">
+        <div class="cart-header">
+            <h3>Your Shopping Bag</h3>
+            <button id="closeCart" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content auth-modal">
+            <div class="modal-header">
+                <h5 class="modal-title">Welcome Back!</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <label>Email Address</label>
+                    <input type="email" id="loginEmail" class="form-control mb-3" placeholder="Enter your email" required>
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" class="form-control mb-3" placeholder="Enter your password" required>
+                    <button type="submit" class="main-btn w-100">Login</button>
+                </form>
+                <p class="auth-switch">Don't have an account?
+                    <a href="#" data-bs-target="#registerModal" data-bs-toggle="modal" data-bs-dismiss="modal">Register</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="registerModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content auth-modal">
+            <div class="modal-header">
+                <h5 class="modal-title">Create Your Account</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm">
+                    <label>Your Name</label>
+                    <input type="text" id="registerName" class="form-control mb-3" placeholder="Enter your name" required>
+                    <label>Email Address</label>
+                    <input type="email" id="registerEmail" class="form-control mb-3" placeholder="Enter your email" required>
+                    <label>Password</label>
+                    <input type="password" id="registerPassword" class="form-control mb-3" minlength="6" placeholder="Create a password" required>
+                    <button type="submit" class="main-btn w-100">Register</button>
+                </form>
+                <p class="auth-switch">Already have an account?
+                    <a href="#" data-bs-target="#loginModal" data-bs-toggle="modal" data-bs-dismiss="modal">Login</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
